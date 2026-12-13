@@ -64,6 +64,7 @@
 | [0503-next-greater-element-ii](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/0735-asteroid-collision) |
+| [0860-lemonade-change](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 | [1004-max-consecutive-ones-iii](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -197,6 +198,7 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/adityamsr2606/LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Trie
 |  |
